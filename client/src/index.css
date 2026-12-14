@@ -1,0 +1,76 @@
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1a1a1a;
+  --muted: #5b6472;
+  --accent: #2563eb;
+  --danger: #c0392b;
+  --border: #dfe3e8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 1.6rem; margin: 0 0 20px; }
+
+.form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.form input {
+  flex: 1 1 160px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button.danger { background: var(--danger); }
+
+.summary { color: var(--muted); font-size: 0.9rem; }
+
+.list { display: grid; gap: 12px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+.card.available { border-inline-start: 4px solid #2e9e5b; }
+.card.full { border-inline-start: 4px solid var(--danger); }
+.card header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.card h2 { font-size: 1.1rem; margin: 0; }
+.badge {
+  font-size: 0.8rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.card footer { display: flex; gap: 8px; margin-top: 12px; }
+
+.message {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+.message.error { border-color: var(--danger); color: var(--danger); }
