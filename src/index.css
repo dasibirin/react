@@ -148,3 +148,18 @@ button {
   border-top: 1px solid #e5e7eb;
   color: #374151;
 }
+
+/* ===== הודעת שגיאה ===== */
+.error-box {
+  margin: 16px 0;
+  padding: 14px 16px;
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+  border-radius: 10px;
+  text-align: right;
+}
+
+.error-box p {
+  margin: 0 0 8px;
+}
